@@ -1,0 +1,6 @@
+build/
+__pycache__/
+local/
+.DS_Store
+.vscode/
+.idea/
